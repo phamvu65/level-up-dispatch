@@ -1,9 +1,8 @@
 <!doctype html>
-<html lang="vi">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Nếu ngắt kết nối Vita Dream, em sẽ mất gì? · Level up Dispatch</title>
+<html lang="vi"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>62 thao tác, hai công cụ bị bỏ sót · Level up Dispatch</title>
+<meta name="description" content="Trải nghiệm của một người bán hàng cùng ba đề xuất để Dispatch giúp người dùng tìm và phối hợp đúng công cụ từ mục tiêu kinh doanh.">
 <style>
 /* Copyright 2019 The Manrope Project Authors (https://github.com/googlefonts/manrope)
 
@@ -242,276 +241,149 @@ OTHER DEALINGS IN THE FONT SOFTWARE.
   unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
 }
 
-:root{--paper:#faf9f1;--ink:#132f24;--green:#25644b;--line:#d0d5c8;--lime:#d8f68b;--sub:#496053}
 *{box-sizing:border-box}
-body{background:var(--paper);margin:0;color:var(--ink);font:500 17px/1.6 'Manrope Variable',Arial,sans-serif}
-.wrap{width:min(1152px,89%);margin:auto}
-h1,h2,p,figure{margin:0}
-a,button{color:inherit;font:inherit;cursor:pointer;text-decoration:none}
-button{padding:0;border:none;background:none}
-button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #d2763c;outline-offset:4px}
-nav,.bar,.badge,.row,.action,.cap,footer,.rank,summary{display:flex;align-items:center}
-.bar,footer,.cap,summary{justify-content:space-between}
-.bar{height:83px;border-bottom:1px solid var(--line)}
-.badge{font-weight:800;gap:12px;letter-spacing:-.6px;font-size:19px}
-.badge b{display:grid;place-items:center;width:37px;height:37px;border-radius:50%;background:var(--ink);color:var(--lime);font:italic 650 26px/1 'Newsreader Variable',Georgia,serif;padding-top:5px}
-nav{gap:28px;font-size:14px;font-weight:750}
+:root{--paper:#fcfbf6;--ink:#142f26;--green:#246346;--line:#d7ded4;--sub:#41574d}
+html{scroll-padding-top:85px}
+body{margin:0;background:var(--paper);color:var(--sub);font:500 17px/1.7 'Manrope Variable',Arial,sans-serif}
+button,a,select{color:inherit;font:inherit;cursor:pointer}
+button{background:transparent;border:0;padding:0}
+a{text-decoration:none}
+:focus-visible{outline:3px solid #a85023;outline-offset:4px}
+header{position:sticky;top:0;background:var(--paper);border-bottom:1px solid var(--line);z-index:3}
+.bar,footer,nav,.badge,.action,.peek,summary,.selectors,.abitem,.bands{display:flex;align-items:center}
+.bar,footer{width:min(1040px,90%);margin:auto;justify-content:space-between;font-size:14px}
+.bar{height:68px;color:var(--ink)}
+.badge{font-size:18px;font-weight:800;letter-spacing:-.6px;gap:10px}
+.badge b{display:grid;place-items:center;border-radius:50%;background:var(--ink);color:#daefa9;width:34px;height:34px;font:italic 600 24px/1 'Newsreader Variable',Georgia,serif;padding-top:5px}
+nav{gap:23px;font-weight:650}
 nav a,footer a{padding:12px 0}
-nav a:hover,footer a:hover{text-decoration:underline;text-underline-offset:5px}
-.hero,.study,.idea,.tale{display:grid;align-items:center;grid-template-columns:1.07fr 1fr;gap:6%;padding:64px 0}
-.hero{padding:clamp(46px,5.3vw,80px) 0}
-.kicker,.tag,time{font:700 12px/1.5 'Manrope Variable',sans-serif;letter-spacing:1.6px;text-transform:uppercase}
-.kicker{color:var(--green);display:flex;align-items:center;gap:12px}
-.kicker:before{content:'';width:28px;height:2px;background:currentColor}
-h1{font-size:clamp(46px,5.32vw,72px);line-height:1.15;letter-spacing:-.065em;font-weight:800;margin:23px 0 22px}
-em{font-family:'Newsreader Variable',Georgia,serif;font-style:italic;font-weight:490;color:var(--green);letter-spacing:-.045em}
-h1 em{display:block;font-size:1.1em;margin-top:9px;line-height:1.1}
-.lead{font-size:clamp(17px,1.38vw,20px);max-width:485px;color:var(--sub)}
-.action{margin-top:28px;padding:14px 21px;background:var(--ink);color:white;gap:21px;border-radius:8px;font-size:15px;font-weight:750;width:fit-content}
-.action:hover{background:var(--green)}
-.action span{color:var(--lime);font-size:21px;line-height:1}
-.pair{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-.cover,.frame{position:relative;overflow:hidden;display:block;width:100%;background:#203e32;border-radius:14px}
-.cover{aspect-ratio:9/16}
-.cover img,.frame img{width:100%;height:100%;object-fit:cover;display:block}
-.cover:after,.frame:after{content:'';position:absolute;inset:0;background:linear-gradient(transparent 64%,#0009)}
-.play,.clock{position:absolute;z-index:1;bottom:14px}
-.play{left:13px;background:var(--paper);height:46px;width:46px;border-radius:50%;display:grid;place-items:center;transition:background .18s}
-.play:after,.tri{content:'';border-left:13px solid var(--ink);border-top:8px solid transparent;border-bottom:8px solid transparent;margin-left:4px}
-.cover:hover .play{background:var(--lime)}
-.clock{right:14px;color:white;font:600 13px/1.3 monospace;bottom:24px}
-.cap{margin-top:11px;font-size:14px;font-weight:800}
-.cap span{font-size:13px;font-weight:600;color:var(--sub)}
-.study,.tale{border-top:1px solid var(--line);align-items:start}
-h2{font-size:clamp(32px,3.25vw,48px);letter-spacing:-.045em;line-height:1.16;font-weight:800;text-wrap:balance}
-h2 em{font-size:1.1em}
-.kicker+h2{margin:16px 0 19px}
-.bodycopy p+p{margin-top:14px}
-p{max-width:58ch}
-.study p,.tale p{color:var(--sub)}
-strong{font-weight:800;color:var(--ink)}
-.comparison{background:#eef0e2;border-radius:16px;padding:26px 29px}
-.big{font-size:clamp(43px,4.6vw,68px);font-weight:800;line-height:1.12;letter-spacing:-.055em;color:var(--green)}
-.small{font-size:14px;color:var(--sub);line-height:1.6}
-.rank{justify-content:space-between;margin-top:19px;font-size:15px}
-.rank b{font-variant-numeric:tabular-nums}
-.meter{margin-top:7px;height:11px;border-radius:2px;background:#d8dece}
-.meter div{height:100%;background:var(--green);border-radius:2px}
-.meter.alt div{background:#788858}
-.comparison .small:last-child{margin-top:17px}
-.reelbox{padding:0 0 44px}
-.reelhead{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap;margin:0 0 18px}
-.reelhead h3{margin:0;font-size:22px;letter-spacing:-.6px}
-.selectors{display:flex;gap:7px}
-.selectors button{border:1px solid #aab6a6;border-radius:7px;font-size:15px;font-weight:750;min-height:44px;padding:0 15px}
-.selectors button:hover{background:#e7ead9}
-.selectors button[aria-pressed=true]{background:var(--ink);color:var(--lime);border-color:var(--ink)}
-.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
-.frame{aspect-ratio:1.55;border-radius:9px}
-.frame img{object-position:center 44%}
-.frame time{position:absolute;left:12px;top:12px;color:white;background:#132f24ed;border-radius:4px;font-family:monospace;padding:4px 8px;letter-spacing:.5px;z-index:1}
-.frame .play{width:44px;height:44px;bottom:10px;left:auto;right:10px;background:#ffffffdf}
-.frame:hover .play{background:var(--lime)}
-#caption{margin:14px 0;max-width:none}
-details{border-top:1px solid var(--line);margin-top:24px}
-summary{cursor:pointer;font-size:16px;font-weight:800;list-style:none;padding:16px 0;gap:12px}
-summary::-webkit-details-marker{display:none}
-summary:after{content:'+';font-size:24px}
-details[open] summary:after{content:'−'}
-table{width:100%;border-collapse:collapse;text-align:right;font-size:15px;font-variant-numeric:tabular-nums}
-td,th{border-bottom:1px solid var(--line);padding:9px 6px}
-td:first-child,th:first-child{text-align:left}
-th{font-size:13px;color:var(--sub)}
-td button{display:flex;align-items:center;text-align:left;gap:10px;min-height:44px;font-weight:800}
-td button:hover{text-decoration:underline}
-.tri{border-width:5px 0 5px 8px}
-.note{margin:15px 0;max-width:92ch}
-.tale{padding:45px 0}
-.tale h2{font-size:clamp(28px,2.8vw,39px);margin-bottom:0}
-.deep{background:var(--ink);color:#fffef3}
-.deep .kicker,.deep strong,.deep em{color:var(--lime)}
-.idea{align-items:start}
-.idea p{color:#e1e8de}
-.ab{padding:25px;background:#234335;border-radius:14px}
-.abitem{display:grid;grid-template-columns:32px 1fr;align-items:center;gap:9px;margin:16px 0;font-size:14px}
-.bands{display:flex;gap:4px}
-.bands span{border:1px solid #bad098;border-radius:5px;background:#d8f68b;color:#142f22;flex:1;text-align:center;padding:13px 0;font-weight:800}
-.bands span:nth-child(2):not(.same){background:#bde3d3}
-.bands span:nth-child(3):not(.same){background:#ffdbb5}
-.ab .small{margin-top:14px}
-footer{padding:21px 0;gap:12px;font-size:13px;color:var(--sub)}
-dialog{background:#102a20;border:0;padding:12px;border-radius:18px;width:min(94vw,430px);color:white}
-dialog::backdrop{background:#091711db}
-dialog video{margin:auto;display:block;width:100%;max-height:75vh;background:black;border-radius:10px}
-dialog .row{justify-content:space-between;font-size:15px;font-weight:750;padding-left:7px;margin-bottom:6px}
-dialog button{min-width:48px;min-height:46px;font-size:25px}
-body:has(dialog[open]){overflow:hidden}
-.tale h2{margin-bottom:16px}
-.compare39{padding:20px 24px}
-.peek{display:inline-flex;align-items:center;gap:10px;font-weight:800;font-size:15px;min-height:44px;border-radius:7px;background:var(--ink);color:var(--paper);padding:0 16px}
-.peek .tri{border-left-color:var(--lime);margin:0}
-.peek:hover{background:var(--green)}
-.compare39 table{margin-top:8px}
-.compare39 th,.compare39 td{padding:8px 3px}
-.compare39 td{border-color:#c6cebf}
-.ab .tag{color:var(--lime)}
-.ab .question{font-size:19px;line-height:1.5;font-weight:700;margin:14px 0 18px}
-.ab .small{font-size:15px}
-.ab .label{font-size:13px;font-weight:700;color:#c6d8cf;margin:0 0 12px}
-.idea h2{font-size:clamp(33px,3.1vw,44px)}
-.closing{padding:24px 0 32px;border-top:1px solid #486052;font-size:clamp(18px,1.8vw,25px);line-height:1.45;letter-spacing:-.025em;font-weight:700}
-.closing p{max-width:72ch}
-@media(max-width:960px){
-.hero,.study,.idea,.tale{gap:4%;grid-template-columns:1fr 1fr}
-h1{font-size:5.2vw}
-body{font-size:16px}
-.cap{display:block}
-.cap span{display:block}
-}
-@media(max-width:760px){
-.wrap{width:90%}.bar{height:68px}nav{font-size:13px;gap:14px}.badge{font-size:16px;gap:7px}.badge b{width:31px;height:31px;font-size:22px}nav a:first-child{display:none}
-.hero,.study,.idea,.tale{display:flex;flex-direction:column;align-items:stretch;gap:26px;padding:38px 0}
-.hero{padding-bottom:30px}.kicker{font-size:11px}h1{font-size:clamp(36px,10.15vw,60px);margin:17px 0 12px}.action{margin-top:18px;font-size:14px;padding:12px 17px}.pair{gap:10px;width:min(100%,470px);margin:auto}
-.play{bottom:9px;left:8px;width:44px;height:44px}.clock{right:10px;bottom:21px;font-size:12px}
-.cap{margin-top:7px}.comparison{padding:20px}.reelhead{gap:12px}
-.selectors{width:100%;gap:5px}.selectors button{flex:1;padding:0 3px;font-size:14px}
-.strip{gap:6px}.frame{aspect-ratio:9/16;border-radius:6px}.frame time{top:6px;left:5px;font-size:11px;padding:3px 5px}
-.frame .play{width:30px;height:30px;right:6px;bottom:7px}.frame .play:after{border-width:5px 0 5px 9px}
-table,th{font-size:12px}td,th{padding:6px 3px}td button{gap:4px}.ex{display:none}.ab{padding:19px}
-footer{align-items:flex-start;flex-direction:column;gap:4px}.reelbox{padding-bottom:18px}
-}
-@media(max-width:395px){.compare39{padding:14px}.compare39 table{font-size:11.5px}.tale h2{margin-bottom:15px}nav a:nth-child(2){display:none}.cap span{font-size:12px}.selectors button{font-size:13px}.kicker{letter-spacing:1px}.abitem{grid-template-columns:20px 1fr;font-size:12px}}
-.hero{padding:48px 0}
-.idea{padding:48px 0}
-.study{border:0;padding:48px 0}
-.steps{padding:0;margin:15px 0 18px;list-style:none;counter-reset:step}
-.steps li{counter-increment:step;position:relative;padding-left:35px;font-size:15px;line-height:1.55;margin-bottom:13px;color:#e1e8de}
-.steps li:before{content:counter(step);position:absolute;left:0;top:2px;display:grid;place-items:center;border-radius:50%;width:23px;height:23px;background:var(--lime);color:var(--ink);font-size:13px;font-weight:800}
-.steps b,.measures h3{color:#fffef3}
-.abitem{margin:8px 0}
-.bands span{padding:6px 0}
-.ab .label{margin:12px 0 0}
-.measures h3{margin:0 0 13px;font-size:21px;letter-spacing:-.6px}
-.measures p{font-size:16px}
-@media(max-width:760px){.hero,.idea,.study{padding:32px 0}.steps li{font-size:14px}.hero h1 br{display:none}.hero h1 em{margin-top:4px}.hero h1{font-size:clamp(39px,11vw,56px)}}
-html{scroll-padding-top:86px}
-header{position:sticky;top:0;z-index:4;background:var(--paper);box-shadow:0 1px 0 var(--line)}
-#progress{position:absolute;bottom:-1px;height:3px;background:var(--green);width:0}
-.bar{height:72px;border:0}
-nav{gap:22px}
-nav a[aria-current]{text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:2px;color:var(--green)}
+nav a:hover,nav a[aria-current],footer a:hover{text-decoration:underline;text-underline-offset:6px}
 #jump{display:none}
-.hero{padding:55px 0;grid-template-columns:1.18fr 1fr}
-.hero h1{font-size:clamp(39px,4.05vw,56px);line-height:1.14;letter-spacing:-.051em;text-wrap:balance}
-.hero h1 em{margin-top:7px;line-height:1.12;font-size:1.13em}
-.bodycopy>p{color:var(--sub)}
-.deep .bodycopy>p,.deep .ab p{color:#e6ede4}
-.hero .pair{align-self:center}
-.asks{margin:14px 0;padding-left:22px}
-.asks li{margin:7px 0}
-.asks li::marker{color:var(--green)}
-.totals,.permissions{margin:20px 0 0}
-.totals dl{display:grid;grid-template-columns:minmax(0,1fr) auto;line-height:1.4;align-items:stretch;margin:16px 0}
-.totals dt,.totals dd{display:flex;align-items:center;padding:10px 0;border-bottom:1px solid var(--line);font-size:15px}
-.totals dd{margin:0;font-size:18px;justify-content:flex-end;font-weight:800;letter-spacing:-.3px}
-.totals dt{padding-right:12px}
-.totals p.small{font-size:13px;margin:0}
-.pull{margin:0;padding:36px clamp(22px,5vw,72px);font-weight:700;font-size:clamp(23px,2.4vw,34px);letter-spacing:-.036em;background:#e6f0cd;line-height:1.38;border-radius:15px;text-align:center;text-wrap:balance}
-.pull em{font-size:1.12em}
-#video39{padding-top:38px;align-items:center}
-#van-de{padding:52px 0 42px}
-#van-de+.pull{margin:0 0 58px}
-.permissions{padding:28px 30px;border-radius:15px;background:var(--ink);margin:0 0 22px;color:#fffef3}
-.tale .permissions p{color:#f3f8eb}
-.permissions strong,.permissions .tag{color:var(--lime)}
-.counts{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:22px 0;padding-bottom:22px;border-bottom:1px solid #597465}
-.counts b{display:block;font:800 52px/1.1 'Manrope Variable',sans-serif;letter-spacing:-.055em}
-.counts i{font:400 36px/1 serif;color:var(--lime)}
-.counts span{font-size:14px}
-.pitch{max-width:880px;padding-top:60px}
-.pitch h2{font-size:clamp(33px,3.45vw,50px)}
-.pitch p{max-width:74ch;color:#dfebdf}
-.pitch blockquote{margin:25px 0 40px;padding-left:20px;border-left:3px solid var(--lime);font:italic 480 clamp(26px,2.3vw,32px)/1.26 'Newsreader Variable',serif;color:var(--lime);max-width:44ch}
-.feature{border-top:1px solid #466252;display:grid;grid-template-columns:1fr 1fr;gap:7%;padding:40px 0;align-items:start}
-.feature h3{line-height:1.22;font-size:clamp(26px,2.4vw,36px);letter-spacing:-.045em;text-wrap:balance;margin:10px 0 15px}
-.feature h4{margin:0 0 12px;font-size:20px;letter-spacing:-.03em}
-.feature .tag,.check .tag{color:var(--lime)}
-.feature .ab{margin:0}
-.feature .bodycopy>.ab{margin-top:22px}
-.feature .ab p{font-size:16px;margin-top:13px}
-.feature .ab .label,.feature .ab .small{font-size:13px;color:#ceddd1;margin-bottom:0}
-.feature .abitem{margin:12px 0 0}
-.steps li{font-size:16px;padding-left:36px;min-height:26px}
-.check{padding:25px 0 44px;display:grid;grid-template-columns:1fr auto;column-gap:36px;align-items:center;border-top:1px solid #466252}
-.check .tag{grid-column:1/-1;margin-bottom:10px}
-.check p{max-width:82ch;font-size:16px}
-.check .peek{background:var(--lime);color:var(--ink)}
-.check .peek:hover{background:#fff}
-.why,.metrics{padding:56px 0}
-.highlight{padding:18px 22px;background:#e6f0cd;border-radius:9px;font-weight:800;letter-spacing:-.025em;font-size:20px;line-height:1.45}
-.bodycopy>.highlight{color:var(--ink)}
-.score{margin:0;counter-reset:val}
-.score dt{padding:15px 0 4px 43px;font-weight:800;counter-increment:val;position:relative;border-top:1px solid var(--line)}
-.score dt:before{content:"0" counter(val);position:absolute;left:0;top:16px;font-size:15px;font-weight:800;color:var(--green)}
-.score dd{margin:0;padding:0 0 15px 43px;color:var(--sub);font-size:15px}
-.score dt:first-child{border-top:0;padding-top:0}
-.score dt:first-child:before{top:1px}
-.end{padding:62px 0;text-align:center}
-.end .kicker{justify-content:center}
-.end .kicker:before{display:none}
-.end h2{max-width:850px;margin:16px auto 22px}
-.end p{max-width:70ch;margin:13px auto 0;color:#e6ede5}
-.end .answer{font-size:clamp(23px,2.5vw,33px);font-weight:750;letter-spacing:-.035em;max-width:42ch;color:var(--lime);line-height:1.32;text-wrap:balance;margin-top:24px}
-@media(max-width:1060px){
-nav{gap:14px;font-size:13px}.hero{grid-template-columns:1.13fr 1fr;gap:4%}
+main{width:min(750px,89%);margin:auto}
+.hero{padding:62px 0 42px}
+.kicker,.tag{font-size:12px;font-weight:800;letter-spacing:1.5px;color:var(--green);text-transform:uppercase}
+h1,h2,h3,h4,strong,dt,summary,b{color:var(--ink);font-weight:800}
+h1,h2,h3,h4{margin:0;line-height:1.24;letter-spacing:-.04em;text-wrap:balance}
+h1{font-size:clamp(39px,5.1vw,60px);letter-spacing:-.058em;margin:20px 0 24px;line-height:1.15}
+em,blockquote{font-family:'Newsreader Variable',Georgia,serif;font-weight:470;font-style:italic;color:var(--green)}
+h1 em{display:block;margin-top:10px;font-size:1.04em;letter-spacing:-.04em}
+h2{font-size:clamp(29px,3vw,37px);margin-bottom:20px}
+h3{font-size:23px;margin:32px 0 12px}
+h3 span{font-size:14px;font-weight:750;margin-right:14px;letter-spacing:0;color:var(--green);vertical-align:3px}
+p{margin:0 0 15px}
+p:last-child{margin-bottom:0}
+.lead{font-size:19px;line-height:1.62}
+.thesis{margin:24px 0;font-weight:700;color:var(--ink);padding:0 0 0 20px;border-left:3px solid #65965f}
+.action,.peek{width:fit-content;gap:16px;color:var(--paper);background:var(--ink);font-weight:700;border-radius:7px;font-size:15px;min-height:46px;padding:10px 17px}
+.action span{font-size:20px;line-height:1}
+.action:hover,.peek:hover{background:var(--green)}
+.part{border-top:1px solid var(--line);padding:42px 0}
+blockquote{font-size:clamp(24px,2.4vw,30px);letter-spacing:-.02em;line-height:1.35;margin:0 0 15px}
+details{border-bottom:1px solid var(--line)}
+details:first-of-type{border-top:1px solid var(--line);margin-top:21px}
+summary{justify-content:space-between;font-size:15px;line-height:1.55;min-height:52px;list-style:none;gap:10px;cursor:pointer;padding:12px 0;font-weight:700;color:var(--green)}
+summary::-webkit-details-marker{display:none}
+summary:after{content:'+';font-size:22px;font-weight:500}
+details[open]>summary:after{content:'−'}
+summary:hover{text-decoration:underline;text-underline-offset:4px}
+.inside{font-size:15px;padding:8px 0 22px}
+.inside h3,.inside h4{font-size:18px;letter-spacing:-.02em;margin:20px 0 8px}
+.inside>h3:first-child{margin-top:0}
+.inside .tag{font-size:12px;margin:18px 0 10px}
+code{overflow-wrap:anywhere;font-size:14px;color:var(--green)}
+code+p{margin-top:9px}
+ul,ol{padding-left:22px}
+li{margin-bottom:6px}
+.totals dl{display:grid;grid-template-columns:1fr auto;gap:7px 10px}
+dd{margin:0}
+.totals dd{text-align:right}
+.score dt{margin-top:12px}
+.score{margin:0 0 20px}
+.reelhead{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:10px;margin-bottom:14px}
+.reelhead h3{margin:0}
+.selectors{gap:5px}
+.selectors button{min-width:46px;border:1px solid #adbcb2;min-height:44px;border-radius:6px;font-size:14px}
+.selectors button:hover{background:#e1eadd}
+.selectors button[aria-pressed=true]{background:var(--ink);color:white}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.frame{position:relative;border-radius:8px;overflow:hidden;background:var(--ink);aspect-ratio:9/13}
+.frame img{display:block;width:100%;height:100%;object-fit:cover}
+.frame time{position:absolute;top:8px;left:8px;font:600 13px monospace;color:white;background:#102c22dc;padding:5px;border-radius:4px}
+.play{position:absolute;bottom:10px;right:10px;display:grid;place-items:center;background:var(--paper);width:38px;height:38px;border-radius:50%}
+.play:after,.tri{content:'';border-left:11px solid var(--ink);border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+.frame:hover .play{background:#def4a3}
+.peek .tri{border-left-color:#fff}
+#caption{margin:12px 0}
+table{width:100%;border-collapse:collapse;text-align:right;font-size:14px;font-variant-numeric:tabular-nums;margin:12px 0}
+td,th{padding:10px 4px;border-bottom:1px solid var(--line)}
+th{font-weight:700}
+td:first-child,th:first-child{text-align:left}
+td button{display:flex;align-items:center;gap:6px;font-weight:700;min-height:44px;text-align:left}
+td .tri{border-width:5px 0 5px 7px}
+.small,.label{font-size:14px}
+.abitem{gap:10px;margin:9px 0}
+.bands{flex:1;gap:4px}
+.bands span{padding:6px;text-align:center;background:#dbe9d9;flex:1;font-size:14px}
+.bands span:not(:first-child):not(.same){background:#efe3cf}
+.answer{margin-top:25px;font:italic 500 29px/1.35 'Newsreader Variable',Georgia,serif;color:var(--green)}
+footer{border-top:1px solid var(--line);padding:18px 0;gap:16px;font-size:13px}
+footer a{white-space:nowrap}
+dialog{background:var(--ink);color:white;padding:12px;border:none;border-radius:14px;width:min(94vw,430px)}
+dialog::backdrop{background:#081c16d9}
+dialog video{display:block;margin:auto;width:100%;max-height:74vh;background:black;border-radius:9px}
+dialog .row{display:flex;align-items:center;justify-content:space-between;font-size:15px;font-weight:700}
+dialog button{width:46px;height:46px;font-size:26px}
+body:has(dialog[open]){overflow:hidden}
+@media(max-width:820px){nav{display:none}#jump{display:block;font-size:14px;border:1px solid var(--line);border-radius:6px;padding:8px;background:var(--paper);height:44px}}
+@media(max-width:650px){
+.bar{height:62px}.badge{font-size:16px;gap:7px}.badge b{height:29px;width:29px;font-size:21px}#jump{width:112px;font-size:13px}
+.hero{padding:36px 0 30px}.part{padding:32px 0}
+h1{font-size:clamp(30px,7.65vw,45px);margin:15px 0 20px}
+body{font-size:16px;line-height:1.65}
+.lead{font-size:17px}.kicker{font-size:11px;letter-spacing:1px}
+h3{font-size:21px}.thesis{padding-left:15px}
+.selectors{width:100%;gap:4px}.selectors button{flex:1;min-width:0;font-size:13px}
+.frame time{font-size:10px;top:5px;left:5px}.play{width:28px;height:28px;bottom:6px;right:6px}.play:after{border-width:5px 0 5px 8px}
+.frame{aspect-ratio:9/16}.strip{gap:6px}
+table{font-size:12px}td,th{padding:7px 2px}.ex{display:none}
+footer{flex-wrap:wrap;gap:0}
 }
-@media(max-width:910px){
-nav{display:none}
-#jump{display:block;font:700 14px 'Manrope Variable',sans-serif;background:#eaf0df;color:var(--ink);border:1px solid #becbb8;border-radius:7px;padding:9px 8px;width:134px;height:44px}
-.feature{gap:4%}
-}
-@media(max-width:760px){
-html{scroll-padding-top:74px}
-.bar{height:63px}#jump{width:115px;font-size:13px}
-body{line-height:1.58}
-.hero,.tale,.study,#van-de,.feature{padding:32px 0;gap:24px}
-.hero h1{font-size:clamp(32px,8.8vw,49px)}
-.hero h1 em{margin-top:4px}
-.asks{padding-left:19px}
-.feature{display:flex;flex-direction:column;gap:20px;align-items:stretch}
-.pitch{padding:38px 0 0}
-.pull{padding:26px 17px;font-size:22px;text-align:left}
-.totals,.permissions,.ab{padding:19px}
-.totals dt{font-size:13px}
-.totals dd{font-size:15px}
-.counts b{font-size:39px}
-.counts span{font-size:12px;display:block}
-.check{display:block;padding-bottom:35px}
-.check .peek{margin-top:16px}
-#van-de+.pull{margin-bottom:35px}
-.end{padding:35px 0}
-}
-@media(max-width:360px){.badge{font-size:14px}#jump{width:106px}.ab .bands span{font-size:11px}}
+@media(max-width:360px){.badge{font-size:14px}#jump{width:106px}table{font-size:11px}}
+
 </style></head>
 <body id="top">
-<header><div class="wrap bar"><a class="badge" href="#top"><b>B</b>Level up Dispatch</a>
+<header><div class="bar"><a class="badge" href="#top"><b>B</b> Level up Dispatch</a>
 <nav aria-label="Mục lục" id="toc"></nav>
-<select aria-label="Đến phần trong bài" id="jump"><option value="top">Mục lục</option></select></div><div id="progress"></div></header>
+<select aria-label="Đến phần trong bài" id="jump"><option value="top">Mục lục</option></select></div></header>
 <main>
-<div class="wrap">
-<section class="hero"><div class="bodycopy">
-<div class="kicker">Argo Nutri &nbsp; / &nbsp; Góc nhìn người bán hàng</div>
-<h1>Nếu ngày mai em ngắt kết nối Vita&nbsp;Dream khỏi ChatGPT, <em>em sẽ mất gì?</em></h1>
+<section class="hero" id="van-de" data-nav="Phát hiện">
+<div class="kicker">Argo Nutri &nbsp; / &nbsp; Trải nghiệm Vita Dream Dispatch</div>
+<h1>Em thấy 62 thao tác.<br><em>Em vẫn bỏ sót hai công cụ.</em></h1>
+<p class="lead">Sau khi phân tích quảng cáo trên bốn tài khoản TikTok, em định đề xuất Dispatch bổ sung khả năng chẩn đoán hiệu quả và thử nghiệm nội dung. Rồi em đọc lại danh sách công cụ.</p>
+<p>Ngay trong kết nối TikTok Ads đã có <strong>công cụ chẩn đoán quảng cáo</strong> và <strong>công cụ thử nghiệm nội dung</strong>. Em mới kiểm tra mô tả, chưa chạy hai công cụ này. Em chưa biết chúng xử lý được đến đâu.</p>
+<p class="thesis">Em đổi hướng đề xuất. Khi người bán nói điều họ muốn đạt được, Dispatch nên chỉ ra công cụ nào có thể giúp, giải thích quyền còn thiếu và phối hợp các bước ngay trong cuộc trò chuyện.</p>
+<a class="action" href="#de-xuat">Đọc ba đề xuất <span aria-hidden="true">↓</span></a>
+</section>
+<section class="part" id="du-lieu" data-nav="Bằng chứng">
+<h2>Em đã bỏ sót chúng như thế nào?</h2>
+<p>Em bán nông sản qua TikTok. Câu hỏi đưa em đến với Vita Dream Dispatch rất đơn giản. Nếu ngày mai chỉ làm thêm một video, <strong>em nên làm video gì?</strong></p>
+<p>Ban đầu TikTok Ads hoạt động trên Vita Dream Web nhưng em không dùng được qua Dispatch. Em là thành viên duy nhất của thương hiệu. Khi em chuyển kết nối từ cá nhân sang chia sẻ trong thương hiệu, số thao tác hiển thị qua MCP tăng từ <strong>16 lên 62</strong>. Cả 46 thao tác mới đều liên quan đến TikTok Ads.</p>
+<p>Ngay cả khi đã có quyền, em vẫn tự tìm báo cáo, chọn video, đối chiếu đơn Pancake và nghĩ cách kiểm chứng. Mãi đến lúc rà lại từng mô tả, em mới nhận ra có công cụ hỗ trợ chính những việc em đang làm.</p>
+<details><summary>Hai công cụ em tìm thấy và giới hạn kiểm chứng</summary>
+<div class="inside">
+<h3>Chẩn đoán quảng cáo</h3>
+<code>tiktok_ads_tiktok_ads_diagnosis_agent</code>
+<p>Theo mô tả, công cụ có thể tìm nguyên nhân khiến quảng cáo phân phối kém, cảnh báo CPA cao, phát hiện nội dung giảm hiệu quả và gợi ý tối ưu.</p>
+<h3>Thử nghiệm nội dung</h3>
+<code>tiktok_ads_tiktok_ads_creative_testing_agent</code>
+<p>Theo mô tả, công cụ hỗ trợ chọn nhóm quảng cáo đủ điều kiện, lập kế hoạch thử nghiệm theo ngân sách hoặc lượt hiển thị và báo cáo kết quả. Danh mục TikTok còn liệt kê <code>split_test_create</code> và <code>split_test_result_get</code>.</p>
+<p>Em chưa kích hoạt các thử nghiệm này. Việc xác nhận kế hoạch có thể phát sinh chi phí quảng cáo bổ sung. Em cũng chưa xác minh Dispatch có thể tự ghép kết quả với đơn hàng và lưu bài học qua nhiều phiên hay không.</p>
+<p>Đây là trải nghiệm của riêng em. Em chưa biết bao nhiêu người dùng khác cũng bỏ sót các công cụ này.</p></div></details>
+<details><summary>Hành trình sử dụng và dữ liệu của bốn tài khoản</summary><div class="inside">
 <p>Thành thật mà nói, khi mới sử dụng Dispatch, em chưa tìm được câu trả lời đủ thuyết phục.</p>
 <p>Em có thể dùng ChatGPT để viết nội dung, phân tích dữ liệu, lên ý tưởng quảng cáo và tạo hình ảnh. Khi cần sản xuất video, em có nhiều công cụ AI khác để lựa chọn.</p>
 <p><strong>Vậy điều gì sẽ khiến em muốn kết nối Vita Dream với ChatGPT và tiếp tục sử dụng Dispatch mỗi ngày?</strong></p>
 <p>Để tìm câu trả lời, em quyết định thử nghiệm trên chính doanh nghiệp của mình.</p>
-<a class="action" href="#de-xuat">Đến ba đề xuất cho Dispatch <span aria-hidden="true">↓</span></a>
-</div><div class="pair" id="pair"></div></section>
-<section id="du-lieu" data-nav="Dữ liệu" class="tale">
-<div class="bodycopy">
-<div class="kicker">01 &nbsp; Công việc hằng ngày</div>
-<h2>Em đã sử dụng <em>Dispatch</em> như thế nào?</h2>
 <p>Em đang kinh doanh các sản phẩm nông sản trên TikTok. Mỗi ngày, em phải đưa ra những quyết định như sau.</p>
 <ul class="asks">
 <li>Hôm nay nên sản xuất video cho sản phẩm nào?</li>
@@ -519,10 +391,7 @@ body{line-height:1.58}
 <li>Tại sao quảng cáo có nhiều chuyển đổi nhưng doanh thu thực tế chưa tương xứng?</li>
 <li>Ngân sách tiếp theo nên dành cho việc gì?</li></ul>
 <p>Những câu hỏi này xuất hiện trước cả khi em mở một công cụ tạo video.</p>
-</div>
-<div class="bodycopy">
-<p>Em kết nối Vita Dream Dispatch với TikTok Ads và sử dụng thêm Pancake MCP để đối chiếu dữ liệu đơn hàng thực tế.</p>
-<div class="comparison totals">
+<p>Em dùng Vita Dream Dispatch để đọc báo cáo TikTok Ads và kết nối Pancake MCP riêng để đối chiếu đơn hàng thực tế.</p><div class="comparison totals">
 <div class="kicker">7 ngày &nbsp; / &nbsp; 14–20.12.2026</div>
 <dl>
 <dt>Tài khoản quảng cáo</dt><dd>4</dd>
@@ -533,22 +402,15 @@ body{line-height:1.58}
 <dt>Đơn Pancake ghép được theo chiến dịch</dt><dd>263</dd>
 </dl>
 <p class="small">TikTok và Pancake ghi nhận hai loại sự kiện khác nhau. Số đơn ghép được bao gồm nhiều trạng thái, kể cả đơn hủy.</p></div>
-</div></section>
-<blockquote class="pull">“Nếu ngày mai chỉ có thể sản xuất thêm một video, <em>em nên làm video gì?”</em></blockquote>
-<section id="quan-sat" data-nav="Phát hiện">
-<div class="study"><div class="bodycopy">
-<div class="kicker">02 &nbsp; Điều khiến em đổi ý</div>
-<h2>43 video rau má và <em>một giả thuyết.</em></h2>
-<p>Em chọn bột rau má đậu xanh để phân tích sâu hơn. Chỉ trong một tuần, em đã chi <strong>220,64 USD</strong> cho 43 video quảng cáo khác nhau.</p>
-<p>Em sử dụng AI để truy xuất, xem và so sánh sáu video có chi phí từ 10 USD trở lên, chiếm <strong>84,9% ngân sách</strong> của sản phẩm này.</p>
-<p>Bốn video sử dụng gần như cùng một bản thu lời thoại. Ba video phát một đoạn hình dài 10 giây ba lần. Em chia nhóm theo cách dựng và tính chi phí cho mỗi chuyển đổi TikTok (CPA).</p>
+</div></details>
+<div id="quan-sat">
+<h3>Điều khiến em phải xem lại kết luận</h3>
+<p>Trong tuần 14–20/12/2026, em chi 220,64 USD cho 43 video rau má. Em dùng AI so sánh hình ảnh và âm thanh của sáu video chiếm 84,9% chi phí. Nhóm đa cảnh có chi phí trên mỗi chuyển đổi TikTok (CPA) thấp hơn nhóm lặp cảnh <strong id="delta">27,45%</strong>.</p>
+<p>Em định bỏ cảnh lặp. Rồi em thấy hai chiến dịch cùng dùng video 39 nhưng CPA của chiến dịch này cao gấp <strong>2,88 lần</strong> chiến dịch kia. Khi bỏ riêng video 39 khỏi phép tính, chênh lệch giữa hai nhóm giảm còn 17,15%.</p>
+<p>Em đã có một giả thuyết để thử. Em chưa có đủ bằng chứng để kết luận cách dựng nào bán hàng tốt hơn. Đó chính là lúc em muốn Dispatch gợi ý bước tiếp theo.</p>
 </div>
-<div class="comparison">
-<div class="big" id="delta">27,45%</div>
-<p><strong>CPA thấp hơn ở nhóm có hình ảnh đa dạng</strong></p>
-<div id="meters"></div>
-<p class="small">Nhóm lặp cảnh chi 100,16 USD cho 30 chuyển đổi. Nhóm đa cảnh chi 87,20 USD cho 36 chuyển đổi.</p>
-</div></div>
+<details><summary>Xem sáu video thật và kiểm tra cách tính CPA</summary><div class="inside">
+<p>Em chọn sáu video có chi phí từ 10 USD trở lên. Bốn video sử dụng gần như cùng một bản thu lời thoại. Ba video phát một đoạn hình dài 10 giây ba lần. Chọn từng video để xem các khung hình cách nhau 10 giây.</p>
 <section class="reelbox" id="video">
 <div class="reelhead"><h3>Ba thời điểm, cách nhau 10 giây</h3><div class="selectors" id="pick" role="group" aria-label="Chọn video"></div></div>
 <div class="strip" id="strip"></div><p id="caption" aria-live="polite"></p>
@@ -560,63 +422,39 @@ body{line-height:1.58}
 <p class="small note">Để tính mức giảm <strong>27,45%</strong>, em lấy chênh lệch giữa hai mức CPA chia cho CPA của nhóm lặp cảnh. Em dùng số chưa làm tròn trong phép tính này.</p>
 <p class="small note">Khi bỏ video 39 để xem kết quả nhạy đến đâu, nhóm lặp cảnh còn 70,17 USD và 24 chuyển đổi. So với nhóm này, CPA của nhóm đa cảnh thấp hơn 17,15%. Phép tính chính vẫn giữ cả sáu video.</p>
 </details></section>
-<div class="tale" id="video39">
-<div class="bodycopy"><div class="kicker">Phản ví dụ &nbsp; / &nbsp; Video 39</div>
-<h2>Cùng một video, CPA cao gấp <em>2,88 lần.</em></h2>
-<p>Lúc đầu, em nghĩ mình đã tìm ra câu trả lời. Em nên sản xuất thêm những video có nhiều phân cảnh khác nhau. Nhưng khi tiếp tục kiểm tra, em thấy hai chiến dịch dùng <strong>cùng một mã video gốc</strong>. Nội dung giữ nguyên, chi phí chuyển đổi vẫn khác xa nhau.</p>
-<p>Em thử loại video 39 khỏi phép tính ban đầu. Mức chênh lệch giữa hai nhóm giảm từ <strong>27,45% xuống 17,15%</strong>.</p>
-<p>Em nhận ra mình đã quá vội vàng. Sau 43 video và hơn 220 USD, em vẫn chưa có đủ bằng chứng để xác định yếu tố nào thực sự giúp video bán hàng hiệu quả hơn.</p></div>
-<div class="comparison compare39">
+<div id="video39"><h3>Video 39 trong hai chiến dịch</h3><div class="comparison compare39">
 <button class="peek" onclick="openVideo(3)" aria-label="Phát video 39"><span class="tri" aria-hidden="true"></span> Xem video 39</button>
 <table aria-label="Hai chiến dịch cùng dùng video 39, đơn vị USD"><thead><tr><th>Chiến dịch</th><th>Chi phí</th><th>Chuyển<br>đổi</th><th>CPA</th></tr></thead><tbody>
 <tr><td>Rau má 7/12</td><td>17,69</td><td>2</td><td><b>8,85</b></td></tr>
 <tr><td>Rau má 15/12</td><td>12,30</td><td>4</td><td><b>3,08</b></td></tr>
 </tbody></table>
 <p class="small">Đơn vị USD. 7/12 và 15/12 là một phần tên chiến dịch. Cả hai cùng đo trong tuần 14–20/12. Tỷ số từ số liệu gốc là (17,69 ÷ 2) ÷ (12,30 ÷ 4) ≈ 2,88.</p>
-<p class="small">Với sáu chuyển đổi, em chưa thể tách ảnh hưởng của cách dựng khỏi bối cảnh và cách phân phối quảng cáo.</p></div></div>
+<p class="small">Với sáu chuyển đổi, em chưa thể tách ảnh hưởng của cách dựng khỏi bối cảnh và cách phân phối quảng cáo.</p></div></div></div></details>
 </section>
-<section id="van-de" data-nav="Vấn đề" class="tale">
-<div class="bodycopy"><div class="kicker">03 &nbsp; Trải nghiệm sử dụng</div>
-<h2>Em vẫn phải tự <em>điều phối mọi việc.</em></h2>
-<p>Em phải biết mình cần dữ liệu gì, lấy từ đâu, sử dụng công cụ nào, đối chiếu như thế nào, đặt ra giả thuyết gì và cuối cùng quyết định nên tạo nội dung gì.</p>
-<p>Ngay cả khi AI có thể thực hiện từng công việc riêng lẻ, em vẫn phải chủ động kết nối chúng lại với nhau.</p>
-<p>Em cũng gặp một vấn đề rất cụ thể. Tài khoản TikTok Ads đã được kết nối và sử dụng được trên Vita Dream Web. Khi truy cập qua Dispatch, em lại không dùng được các công cụ TikTok Ads.</p></div>
-<div class="bodycopy">
-<div class="permissions">
-<div class="tag">Số thao tác có thể gọi qua MCP</div>
-<div class="counts"><div><b>16</b><span>Kết nối cá nhân</span></div><i aria-hidden="true">→</i><div><b>62</b><span>Chia sẻ với thương hiệu</span></div></div>
-<p>Sau khi em đổi phạm vi chia sẻ, Dispatch hiển thị thêm <strong>46 thao tác TikTok Ads.</strong></p></div>
-<p><strong>Em là thành viên duy nhất của thương hiệu.</strong> Cùng một tài khoản, một thương hiệu và một nguồn dữ liệu, em lại có hai trải nghiệm khác nhau.</p>
-</div></section>
-<blockquote class="pull">Người dùng đang phải hiểu cách Dispatch hoạt động để sử dụng nó hiệu quả, trong khi Dispatch chưa hiểu đủ <em>công việc mà người dùng muốn hoàn thành.</em></blockquote>
-</div>
-<section class="deep" id="de-xuat" data-nav="Đề xuất">
-<div class="wrap">
-<div class="pitch"><div class="kicker">04 &nbsp; Ba cải tiến cho Dispatch</div>
-<h2>Em muốn bắt đầu từ <em>mục tiêu kinh doanh.</em></h2>
-<p>Em muốn giao việc bằng ngôn ngữ tự nhiên ngay trong ChatGPT. Từ mục tiêu đó, Dispatch sẽ chủ động xác định những công việc cần thực hiện. Chẳng hạn, mỗi sáng em có thể hỏi một câu.</p>
-<blockquote>“Hôm nay em nên làm gì để cải thiện doanh thu của Argo&nbsp;Nutri?”</blockquote></div>
-<article class="feature">
-<div class="bodycopy"><div class="tag">01 / 03</div><h3>Hiểu những gì người dùng đang có</h3>
-<p>Khi kết nối, em muốn Dispatch xác định thương hiệu em đang làm việc, sản phẩm đang bán, những nguồn dữ liệu đã kết nối, nội dung từng sản xuất và quyền còn thiếu.</p></div>
-<div class="bodycopy"><h4>Giải thích ngay khi không đọc được dữ liệu</h4>
-<p>Nếu TikTok Ads đã kết nối trên Vita Dream nhưng Dispatch chưa được phép đọc, AI cần giải thích nguyên nhân và hướng dẫn cách xử lý ngay trong cuộc trò chuyện. Người dùng quyết định có thay đổi phạm vi chia sẻ hay không.</p>
-<p>Em không muốn phải tự tìm hiểu MCP, danh sách công cụ hay cấu hình chia sẻ để biết mình có thể làm gì.</p></div>
+<section class="part" id="de-xuat" data-nav="Đề xuất">
+<h2>Bắt đầu từ điều người bán muốn làm</h2>
+<blockquote>“Hôm nay em nên làm gì để cải thiện doanh thu của Argo Nutri?”</blockquote>
+<p>Em muốn hỏi một câu như vậy trong ChatGPT hoặc Claude. Để trả lời, Dispatch có thể phối hợp những khả năng đã có theo ba bước.</p>
+<article>
+<h3><span>01</span>Cho em biết dữ liệu nào đã sẵn sàng</h3>
+<p>Dispatch kiểm tra thương hiệu, sản phẩm, tài sản đã tạo và các kết nối có thể dùng cho câu hỏi này. Nếu TikTok Ads hoạt động trên web nhưng chưa đọc được qua MCP, hãy chỉ rõ quyền còn thiếu và cách xử lý. Em quyết định có thay đổi phạm vi chia sẻ hay không.</p>
 </article>
-<article class="feature">
-<div class="bodycopy"><div class="tag">02 / 03</div><h3>Phát hiện cơ hội trước khi đề xuất sáng tạo</h3>
-<p>Em muốn Dispatch nhìn cả chi phí quảng cáo lẫn những gì xảy ra sau khi khách đặt hàng. Có những ngày, việc cần ưu tiên là xử lý các đơn đang vướng ở khâu vận chuyển.</p>
-<p><strong>Dispatch nên biết khi nào việc tạo thêm nội dung chưa phải ưu tiên tốt nhất cho doanh nghiệp.</strong></p>
-</div>
-<div class="ab bodycopy"><div class="tag">Phản hồi minh họa từ dữ liệu thật</div>
+<article>
+<h3><span>02</span>Gợi ý đúng công cụ vào lúc cần</h3>
+<p>Với rau má, Dispatch có thể đề nghị chẩn đoán chênh lệch CPA trước khi tạo thêm video. Với mứt gừng, Pancake ghi nhận <strong>9 đơn có tổng COD 2.370.000 đồng</strong> gặp vấn đề ở khâu lấy hàng. Lúc ấy, em muốn được nhắc kiểm tra vận chuyển trước khi tăng quảng cáo.</p>
+<details><summary>Ví dụ phản hồi dựa trên dữ liệu thật</summary><div class="inside"><div class="ab bodycopy"><div class="tag">Phản hồi minh họa từ dữ liệu thật</div>
 <p>“Trong tuần vừa qua, bạn đã chi <strong>220,64 USD cho 43 video</strong> quảng cáo rau má. Trong sáu video được phân tích, nhóm ba video lặp cảnh có CPA cao hơn nhóm còn lại.</p>
 <p>Chưa đủ dữ liệu để kết luận việc lặp cảnh là nguyên nhân. Tôi đề xuất kiểm chứng bằng một biến thể của video 48 trước khi bạn sản xuất thêm hàng loạt video.</p>
 <p>Ngoài ra, <strong>9 đơn mứt gừng với tổng COD 2.370.000 đồng</strong> đang gặp vấn đề ở khâu lấy hàng. Bạn nên kiểm tra khả năng xử lý đơn trước khi mở rộng quảng cáo cho sản phẩm này.”</p>
-<p class="small">COD là số tiền dự kiến thu hộ. Các đơn này mang nhãn “Không lấy được hàng” tại thời điểm kiểm tra.</p></div>
+<p class="small">COD là số tiền dự kiến thu hộ. Các đơn này mang nhãn “Không lấy được hàng” tại thời điểm kiểm tra.</p></div></div></details>
 </article>
-<article class="feature">
-<div class="bodycopy"><div class="tag">03 / 03</div><h3>Biến đề xuất thành hành động và ghi nhớ kết quả</h3>
-<p>Sau khi em đồng ý kiểm chứng giả thuyết về video rau má, em muốn tiếp tục công việc ngay trong cuộc trò chuyện.</p>
+<article>
+<h3><span>03</span>Giúp em đi từ đề xuất đến kết quả</h3>
+<p>Nếu em đồng ý kiểm chứng, Dispatch nên dùng tiếp video 48 vừa tìm được, đề xuất chỉ đổi hình trong 20 giây cuối và giữ nguyên âm thanh. Trước khi tạo hoặc chạy thử, hãy báo phần làm được, giới hạn và chi phí để em duyệt.</p>
+<p>Sau đó, em muốn Dispatch lưu giả thuyết cùng mã từng phiên bản, đọc kết quả và đối chiếu với đơn hàng nếu có đủ dữ liệu. Lần sau, em có thể hỏi “Mình đã thử cách này chưa?”</p>
+<details><summary>Video 48 và quy trình thử nghiệm em đề xuất</summary><div class="inside">
+<p><strong>Đã kiểm tra.</strong> Dispatch tìm được video 48 dài 30 giây. Công cụ tạo video trong phiên MCP em truy cập chỉ cho chọn 4, 6 hoặc 8 giây. Em chưa thấy tùy chọn giữ nguyên âm thanh và chỉ thay hình ở một đoạn cụ thể. Em chưa tạo bản B.</p>
+<button class="peek" onclick="openVideo(0)">Xem video 48 gốc ↗</button>
 <div class="ab bodycopy">
 <div class="tag">Hội thoại đề xuất · Video 48</div>
 <p><strong>Em</strong><br>Hãy sử dụng video 48 để kiểm chứng giả thuyết này.</p>
@@ -624,7 +462,7 @@ body{line-height:1.58}
 <div class="abitem"><b>A</b><div class="bands"><span>Cảnh 1</span><span class="same">Cảnh 1</span><span class="same">Cảnh 1</span></div></div>
 <div class="abitem"><b>B</b><div class="bands"><span>Cảnh 1</span><span>Cảnh 2</span><span>Cảnh 3</span></div></div>
 <p class="label">Mỗi ô dài 10 giây. A là video gốc. B là phương án đề xuất, chưa được tạo.</p>
-</div></div>
+</div>
 <div class="bodycopy"><h4>Những việc em muốn giao cho Dispatch</h4>
 <ol class="steps">
 <li>Truy xuất video gốc và tài sản thương hiệu.</li>
@@ -636,46 +474,28 @@ body{line-height:1.58}
 <li>Dùng những gì đã học được cho lần sáng tạo tiếp theo.</li>
 </ol>
 <p><strong>Mọi hành động phát sinh chi phí hoặc xuất bản nội dung đều cần người dùng phê duyệt trước.</strong></p></div>
-</article>
-<div class="check"><div class="tag">Em đã kiểm tra gì qua Dispatch?</div>
-<p>Dispatch tìm được đúng video 48 dài 30 giây. Tuy nhiên, công cụ tạo video trong phiên MCP em truy cập chỉ cho chọn 4, 6 hoặc 8 giây. Em chưa tìm thấy cách giữ nguyên âm thanh gốc và chỉ sửa một đoạn trên dòng thời gian. Đây là khoảng trống em muốn Dispatch giải quyết.</p>
-<button class="peek" onclick="openVideo(0)">Xem video 48 gốc ↗</button></div>
-</div></section>
-<div class="wrap">
-<section class="tale why" data-nav="Giá trị" id="gia-tri">
-<div class="bodycopy"><div class="kicker">05 &nbsp; Giá trị của Vita Dream</div>
-<h2>Đã có ChatGPT và Google Sheets, <em>vì sao em cần Dispatch?</em></h2>
-<p>Em đã tự đặt câu hỏi này nhiều lần. ChatGPT có thể phân tích dữ liệu. Google Sheets có thể lưu lịch sử quảng cáo. Các công cụ AI khác có thể tạo video.</p>
-<p>Em hoàn toàn có thể tự xây dựng một quy trình kết hợp những công cụ đó. Nhưng mỗi lần thực hiện, em phải tự quản lý dữ liệu, tài sản, phiên bản video, giả thuyết, kết quả và những bài học trước đây.</p></div>
-<div class="bodycopy"><p>Đây là cơ hội để Vita Dream tạo ra giá trị riêng. Ngay khi một video được tạo, Vita Dream có thể lưu lại tài sản gốc, kịch bản, những yếu tố đã thay đổi, giả thuyết muốn kiểm chứng và sau đó là kết quả kinh doanh.</p>
-<p>Những kiến thức này có thể tích lũy ở cấp độ thương hiệu và tiếp tục được sử dụng khi người dùng chuyển từ ChatGPT sang Claude hay một trợ lý AI khác.</p>
-<p class="highlight">Em có thể thay đổi trợ lý AI mà không phải bắt đầu lại quá trình tìm hiểu thương hiệu của mình từ đầu.</p>
-<p>Đó là một lý do thực sự để em tiếp tục sử dụng Dispatch.</p></div>
+</div></details></article>
 </section>
-<section class="tale metrics" data-nav="Đo lường" id="do-luong">
-<div class="bodycopy"><div class="kicker">06 &nbsp; Bốn chỉ số em sẽ theo dõi</div>
-<h2>Em sẽ đo lường thành công <em>như thế nào?</em></h2>
-<p>Em đặc biệt quan tâm đến <strong>tỷ lệ người dùng quay lại hằng tuần</strong>.</p>
-<p>Một người dùng có thể tạo 100 video trong ngày đầu tiên rồi không bao giờ quay lại.</p>
-<p>Nếu mỗi sáng họ đều mở ChatGPT để hỏi Dispatch hôm nay nên làm gì cho doanh nghiệp của mình, em nghĩ đó là dấu hiệu đáng giá hơn về sự cần thiết của sản phẩm.</p></div>
-<dl class="score">
+<section class="part" id="do-luong" data-nav="Đo lường">
+<h2>Em sẽ đo điều gì trước tiên?</h2>
+<p>Em sẽ mời hai nhóm người bán cùng giải quyết một việc, chẳng hạn tìm cách kiểm chứng vì sao CPA tăng. Một nhóm dùng trải nghiệm hiện tại, nhóm kia nhận gợi ý theo mục tiêu. Em sẽ đo <strong>tỷ lệ tìm đúng công cụ mà không cần biết tên</strong> và thời gian đến khi có kết quả dùng được.</p>
+<p>Về lâu dài, em quan tâm nhất đến việc người bán có quay lại mỗi tuần để ra quyết định tiếp theo hay không.</p>
+<details><summary>Bốn chỉ số theo dõi lâu dài</summary><div class="inside"><dl class="score">
 <dt>Thời gian từ câu hỏi đến kết quả dùng được</dt><dd>Dispatch đã tiết kiệm bao nhiêu thời gian?</dd>
 <dt>Số thao tác thủ công</dt><dd>Người dùng đã giảm được bao nhiêu việc phải tự làm?</dd>
 <dt>Tỷ lệ thử nghiệm có kết quả đo lường được</dt><dd>Người dùng có học được điều gì sau mỗi lần sáng tạo?</dd>
 <dt>Tỷ lệ người dùng quay lại hằng tuần</dt><dd>Dispatch có trở thành một phần trong công việc thường xuyên của họ?</dd>
 </dl>
-</section></div>
-<section class="deep end" data-nav="Kết" id="ket">
-<div class="wrap">
-<div class="kicker">Quay lại câu hỏi ban đầu</div>
-<h2>Nếu ngày mai em ngắt kết nối Vita&nbsp;Dream khỏi ChatGPT, <em>em sẽ mất gì?</em></h2>
-<p>Hôm nay, em có thể tìm một công cụ khác để tạo video.</p>
-<p>Nhưng nếu một ngày Dispatch đã cùng em thực hiện hàng trăm thử nghiệm, hiểu những gì khách hàng của em quan tâm, ghi nhớ những ý tưởng đã thất bại và giúp em đưa ra quyết định tốt hơn mỗi ngày, câu trả lời sẽ rất khác.</p>
-<p class="answer">Em sẽ mất đi một trợ lý đã cùng em học cách phát triển doanh nghiệp của mình.</p>
-<p>Và đó là Dispatch mà em sẵn sàng trả tiền để sử dụng.</p>
-</div>
-</section></main>
-<footer class="wrap"><span>Argo Nutri &nbsp;·&nbsp; TikTok Ads qua Vita Dream MCP và Pancake POS &nbsp;·&nbsp; 14–20/12/2026</span><a href="#top">Về đầu trang ↑</a></footer>
+<p>Một người dùng có thể tạo 100 video trong ngày đầu rồi không bao giờ quay lại. Nếu mỗi sáng họ mở ChatGPT để hỏi Dispatch nên làm gì cho doanh nghiệp, đó là dấu hiệu sản phẩm đã đi vào công việc thường ngày.</p></div></details>
+</section>
+<section class="part end" id="ket" data-nav="Kết">
+<h2>Nếu ngày mai em ngắt kết nối Vita Dream khỏi ChatGPT, <em>em sẽ mất gì?</em></h2>
+<p id="gia-tri">Hôm nay, em có thể dùng ChatGPT để phân tích, Google Sheets để lưu kết quả và một công cụ khác để tạo video. Nhưng chính em phải nối từng tài sản, kịch bản và phiên bản với lý do đã thử và kết quả kinh doanh.</p>
+<p>Vita Dream có cơ hội lưu những bài học đó theo thương hiệu. Khi chuyển từ ChatGPT sang Claude, em vẫn có thể tiếp tục từ lần thử trước, kể cả khi ý tưởng ấy đã thất bại.</p>
+<p class="answer">Khi đó, em sẽ mất đi một trợ lý đã cùng em học cách phát triển doanh nghiệp của mình.</p>
+<p>Và đó là Dispatch mà em sẵn sàng trả tiền để sử dụng.</p></section>
+</main>
+<footer><span>Argo Nutri · TikTok Ads và Pancake POS · 14–20/12/2026</span><a href="#top">Về đầu trang ↑</a></footer>
 <dialog id="player" aria-labelledby="title"><div class="row"><span id="title"></span><button id="exit" aria-label="Đóng video">×</button></div><video controls playsinline preload="metadata"></video></dialog>
 <script>
 const chapters=[...document.querySelectorAll('section[data-nav]')];
@@ -689,7 +509,7 @@ let lastNav='';
 function updateNav(){
  const limit=document.documentElement.scrollHeight-window.innerHeight;
  const here=scrollY>=limit-2?chapters.length-1:chapters.findLastIndex(c=>c.getBoundingClientRect().top<window.innerHeight*.27);
- document.getElementById('progress').style.width=(100*scrollY/Math.max(limit,1))+'%';
+ 
  if(lastNav===here)return;
  lastNav=here;
  [...toc.children].forEach((c,i)=>{if(here===i)c.setAttribute('aria-current','location');else c.removeAttribute('aria-current')});
@@ -715,17 +535,11 @@ dialog.onclose=()=>{video.pause();video.removeAttribute('src');video.load();};
 el('exit').onclick=()=>dialog.close();
 dialog.onclick=e=>{if(e.target===dialog&&e.target.getBoundingClientRect().left>e.clientX)dialog.close()};
 dialog.addEventListener('click',e=>{const r=dialog.getBoundingClientRect();if(e.target===dialog&&(e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom))dialog.close()});
-for(let i of [0,2]){
- const d=data[i],f=document.createElement('figure');
- f.innerHTML='<button class="cover" aria-label="Phát video '+d.id+'"><img alt="'+d.name+'" src="'+d.frames[i===0?0:3]+'">'+play+'<span class="clock">'+(i===0?'00:30':'00:37')+'</span></button><figcaption class="cap">Video '+d.id+'<span>CPA '+money(d.usd/d.cv)+' USD</span></figcaption>';
- f.querySelector('button').onclick=()=>openVideo(i);el('pair').append(f)
-}
 const cpas=[true,false].map(loop=>{
  const group=data.filter(d=>d.loop===loop),sum=group.reduce((a,d)=>a+d.usd,0),num=group.reduce((a,d)=>a+d.cv,0);
  return sum/num;
 });
 el('delta').textContent=money(100*(1-cpas[1]/cpas[0]))+'%';
-cpas.forEach((n,i)=>{el('meters').insertAdjacentHTML('beforeend','<div class="rank"><span>'+(i?'Đa cảnh':'Lặp cảnh')+' · 3 video</span><b>'+money(n)+' USD</b></div><div class="meter '+(i?'':'alt')+'"><div style="width:'+n/cpas[0]*100+'%"></div></div>')});
 function choose(i){
  const d=data[i];
  [...el('pick').children].forEach(b=>b.setAttribute('aria-pressed',b.dataset.id==i));
@@ -751,5 +565,13 @@ for(const i of [0,3,4,2,1,5]){
  row.querySelector('button').onclick=()=>openVideo(i)
 }
 choose(0);
+function showTarget(){
+ const node=document.getElementById(location.hash.slice(1));
+ if(!node)return;
+ let parent=node.parentElement,changed=false;
+ while(parent){if(parent.tagName==='DETAILS'&&!parent.open){parent.open=true;changed=true}parent=parent.parentElement}
+ if(changed)node.scrollIntoView();
+}
+addEventListener('hashchange',showTarget);showTarget();
 </script>
 </body></html>
